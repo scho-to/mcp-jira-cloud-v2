@@ -2,6 +2,8 @@
 
 This is a Message Communication Protocol (MCP) server designed to interact with the Jira API (v2 client) to fetch ticket information.
 
+This line verifies the orca-team pull request workflow.
+
 ## Prerequisites
 
 - Node.js (Recommended version: >= 20.x.x)
