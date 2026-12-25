@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",
-    "jira.js": "^6.4.0"
+    "jira.js": "^6.6.0"
   },
   "devDependencies": {
     "@types/node": "^26.6.6",
